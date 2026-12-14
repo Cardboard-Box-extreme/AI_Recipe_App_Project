@@ -1,0 +1,15 @@
+#Python 3.12 is recommended.
+#Install PyTorch first, with CUDA 12.8 for RTX 50-series GPUs:
+
+#  pip install torch --index-url https://download.pytorch.org/whl/cu128
+
+#The rest of requirements can be installed with:    
+
+#  pip install -r requirements.txt
+
+transformers
+datasets
+accelerate
+pandas
+pyarrow
+sentencepiece
