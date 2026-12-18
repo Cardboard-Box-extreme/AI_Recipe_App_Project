@@ -1,0 +1,5 @@
+setup,recipes,meat_recipes,avg_steps,avg_words,avg_similarity_to_original,numbered_steps_pct,cook_through_pass_pct_meat_only,allergen_added_pct,invented_amounts_pct,new_temperature_pct,repetition_pct,invented_ingredients_pct_NOISY,overall_pass_pct,overall_warning_pct,overall_fail_pct
+Original steps,500,109,7.3,76.9,1.0,99.8,27.5,11.2,17.6,0.0,10.6,99.8,0.2,74.8,25.0
+Untuned,500,109,0.0,80.6,0.21,0.0,8.3,1.6,0.6,5.4,31.6,49.8,0.0,78.6,21.4
+Tuned,500,109,6.1,55.7,0.4,100.0,38.5,6.8,1.0,37.2,22.6,98.6,1.0,79.6,19.4
+Tuned + repetition control,500,109,5.7,48.7,0.41,100.0,37.6,7.2,1.0,37.2,0.4,99.2,0.8,79.0,20.2
